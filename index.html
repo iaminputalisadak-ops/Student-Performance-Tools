@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Student Performance Tool</h1>
+            <p class="subtitle">Track and analyze student academic performance</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Input Section -->
+            <section class="input-section">
+                <h2>Enter Student Information</h2>
+                
+                <div class="student-info">
+                    <label for="studentName">Student Name:</label>
+                    <input type="text" id="studentName" placeholder="Enter student name">
+                </div>
+
+                <div class="subjects-container">
+                    <h3>Subjects & Grades</h3>
+                    <div id="subjectsList"></div>
+                    <button id="addSubjectBtn" class="btn btn-primary">+ Add Subject</button>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>Performance Analysis</h2>
+                
+                <div class="summary-cards">
+                    <div class="card overall-card">
+                        <h3>Overall Performance</h3>
+                        <div class="score-display">
+                            <span class="score" id="overallScore">0</span>
+                            <span class="percentage">%</span>
+                        </div>
+                        <div class="grade-letter" id="overallGrade">-</div>
+                        <div class="gpa-display">GPA: <span id="gpa">0.0</span></div>
+                    </div>
+                </div>
+
+                <div class="subject-breakdown">
+                    <h3>Subject Breakdown</h3>
+                    <div id="subjectCards"></div>
+                </div>
+
+                <div class="visual-chart">
+                    <h3>Performance Visualization</h3>
+                    <div id="chartContainer"></div>
+                </div>
+
+                <div class="insights">
+                    <h3>Performance Insights</h3>
+                    <div id="insightsList"></div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
